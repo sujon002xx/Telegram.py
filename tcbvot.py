@@ -38,7 +38,7 @@ log.setLevel(logging.ERROR)
 # ===============================
 API_ID = 33051805
 API_HASH = '1d1cc0d5d44e87936c7b9fabe7213db3'
-BOT_TOKEN = '8238932591:AAEWAXKNGjk0Hc4L-1lZrK_dlHkFmmoLNqg'
+BOT_TOKEN = '8238932591:AAHTy8HWlHzzGToLZuhbEvjLdAeZ2pHqdh0'
 ADMIN_ID = 8404893492
 
 # Get absolute path of current script directory to avoid permission issues
